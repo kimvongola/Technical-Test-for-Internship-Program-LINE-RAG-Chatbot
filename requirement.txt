@@ -7,4 +7,4 @@ faiss-cpu
 sentence-transformers
 python-multipart
 pydantic
-request
+requests
