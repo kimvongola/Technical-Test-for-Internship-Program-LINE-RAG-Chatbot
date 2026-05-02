@@ -1,5 +1,6 @@
 # Technical-Test-for-Internship-Program-LINE-RAG-Chatbot
 นายกษิดิษฐ์ รังสีวิจิตรประภา 2026
+
 Video Link : [https://youtu.be/g0Ly7rzXZdI](https://youtu.be/g0Ly7rzXZdI)
 ## Installation
 
@@ -121,6 +122,7 @@ GET /
 ```
 
 **Description**
+
 Check if the API server is running.
 
 **Response:**
@@ -144,7 +146,9 @@ Supported file types:
 * pdf
 * txt
 * csv
+
 **Request**
+  
 Content-Type:
 ```
 multipart/form-data
@@ -161,6 +165,7 @@ POST /query
 Send a question to the RAG system.
 
 The system searches relevant document chunks, builds context, sends prompt to the LLM and returns generated response
+
 **Request Body:**
 ```json
 {
